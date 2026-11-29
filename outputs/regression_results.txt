@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:        Obesity_Percent   R-squared:                       0.525
+Model:                            OLS   Adj. R-squared:                  0.517
+Method:                 Least Squares   F-statistic:                     71.75
+Date:                Sun, 29 Nov 2026   Prob (F-statistic):           4.27e-12
+Time:                        18:43:08   Log-Likelihood:                -169.66
+No. Observations:                  67   AIC:                             343.3
+Df Residuals:                      65   BIC:                             347.7
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+===============================================================================================
+                                  coef    std err          t      P>|t|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------
+const                          15.8243      2.274      6.958      0.000      11.283      20.366
+Physical_Inactivity_Percent     0.7246      0.086      8.470      0.000       0.554       0.895
+==============================================================================
+Omnibus:                        1.968   Durbin-Watson:                   2.357
+Prob(Omnibus):                  0.374   Jarque-Bera (JB):                1.253
+Skew:                          -0.279   Prob(JB):                        0.534
+Kurtosis:                       3.370   Cond. No.                         160.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
